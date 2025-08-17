@@ -1,0 +1,217 @@
+2023-09-06 17:08:34.237 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2023-09-06 17:08:34.506 +07:00 [DBG] Hosting starting
+2023-09-06 17:08:34.748 +07:00 [INF] Now listening on: https://localhost:7032
+2023-09-06 17:08:34.749 +07:00 [INF] Now listening on: http://localhost:5136
+2023-09-06 17:08:34.749 +07:00 [DBG] Loaded hosting startup assembly webapi
+2023-09-06 17:08:34.749 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2023-09-06 17:08:34.749 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2023-09-06 17:08:34.749 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-09-06 17:08:34.750 +07:00 [INF] Hosting environment: Development
+2023-09-06 17:08:34.750 +07:00 [INF] Content root path: C:\Users\lenny.le\Videos\10\AspDotNetCore - Copy\webapi
+2023-09-06 17:08:34.750 +07:00 [DBG] Hosting started
+2023-09-06 17:08:35.102 +07:00 [DBG] Connection id "0HMTEO4TLSPMC" accepted.
+2023-09-06 17:08:35.103 +07:00 [DBG] Connection id "0HMTEO4TLSPMC" started.
+2023-09-06 17:08:35.298 +07:00 [DBG] Connection id "0HMTEO4TLSPMD" accepted.
+2023-09-06 17:08:35.298 +07:00 [DBG] Connection id "0HMTEO4TLSPMD" started.
+2023-09-06 17:08:35.588 +07:00 [DBG] Connection id "0HMTEO4TLSPME" accepted.
+2023-09-06 17:08:35.588 +07:00 [DBG] Connection id "0HMTEO4TLSPME" started.
+2023-09-06 17:08:35.805 +07:00 [DBG] Connection 0HMTEO4TLSPME established using the following protocol: "Tls12"
+2023-09-06 17:08:36.169 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/swagger/index.html - -
+2023-09-06 17:08:36.288 +07:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2023-09-06 17:08:36.343 +07:00 [DBG] No candidates found for the request path '/swagger/index.html'
+2023-09-06 17:08:36.344 +07:00 [DBG] Request did not match any endpoints
+2023-09-06 17:08:36.512 +07:00 [DBG] Response markup is scheduled to include browser refresh script injection.
+2023-09-06 17:08:36.759 +07:00 [DBG] Response markup was updated to include browser refresh script injection.
+2023-09-06 17:08:36.764 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/swagger/index.html - - - 200 - text/html;charset=utf-8 598.0775ms
+2023-09-06 17:08:36.863 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/_framework/aspnetcore-browser-refresh.js - -
+2023-09-06 17:08:36.867 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/_vs/browserLink - -
+2023-09-06 17:08:36.932 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/_framework/aspnetcore-browser-refresh.js - - - 200 12344 application/javascript;+charset=utf-8 69.2274ms
+2023-09-06 17:08:37.077 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 210.0107ms
+2023-09-06 17:08:37.146 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/swagger/v1/swagger.json - -
+2023-09-06 17:08:37.147 +07:00 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2023-09-06 17:08:37.147 +07:00 [DBG] Request did not match any endpoints
+2023-09-06 17:08:37.411 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 263.8665ms
+2023-09-06 17:08:38.096 +07:00 [DBG] Connection id "0HMTEO4TLSPMC" reset.
+2023-09-06 17:08:38.096 +07:00 [DBG] Connection id "0HMTEO4TLSPMD" reset.
+2023-09-06 17:08:38.099 +07:00 [DBG] Failed to authenticate HTTPS connection.
+Microsoft.AspNetCore.Connections.ConnectionResetException: An existing connection was forcibly closed by the remote host.
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.DuplexPipeStream.ReadAsyncInternal(Memory`1 destination, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReceiveBlobAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2023-09-06 17:08:38.099 +07:00 [DBG] Failed to authenticate HTTPS connection.
+Microsoft.AspNetCore.Connections.ConnectionResetException: An existing connection was forcibly closed by the remote host.
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.DuplexPipeStream.ReadAsyncInternal(Memory`1 destination, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReceiveBlobAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2023-09-06 17:08:38.176 +07:00 [DBG] Connection id "0HMTEO4TLSPMC" stopped.
+2023-09-06 17:08:38.176 +07:00 [DBG] Connection id "0HMTEO4TLSPMD" stopped.
+2023-09-06 17:08:38.182 +07:00 [DBG] Connection id "0HMTEO4TLSPMC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2023-09-06 17:08:38.182 +07:00 [DBG] Connection id "0HMTEO4TLSPMD" sending FIN because: "The Socket transport's send loop completed gracefully."
+2023-09-06 17:08:52.504 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2023-09-06 17:08:52.725 +07:00 [DBG] Hosting starting
+2023-09-06 17:08:52.964 +07:00 [INF] Now listening on: https://localhost:7032
+2023-09-06 17:08:52.965 +07:00 [INF] Now listening on: http://localhost:5136
+2023-09-06 17:08:52.965 +07:00 [DBG] Loaded hosting startup assembly webapi
+2023-09-06 17:08:52.965 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2023-09-06 17:08:52.965 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2023-09-06 17:08:52.965 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-09-06 17:08:52.966 +07:00 [INF] Hosting environment: Development
+2023-09-06 17:08:52.966 +07:00 [INF] Content root path: C:\Users\lenny.le\Videos\10\AspDotNetCore - Copy\webapi
+2023-09-06 17:08:52.966 +07:00 [DBG] Hosting started
+2023-09-06 17:08:53.219 +07:00 [DBG] Connection id "0HMTEO532LGLB" accepted.
+2023-09-06 17:08:53.219 +07:00 [DBG] Connection id "0HMTEO532LGLA" accepted.
+2023-09-06 17:08:53.220 +07:00 [DBG] Connection id "0HMTEO532LGLB" started.
+2023-09-06 17:08:53.220 +07:00 [DBG] Connection id "0HMTEO532LGLA" started.
+2023-09-06 17:08:53.621 +07:00 [DBG] Connection id "0HMTEO532LGLC" accepted.
+2023-09-06 17:08:53.621 +07:00 [DBG] Connection id "0HMTEO532LGLC" started.
+2023-09-06 17:08:53.817 +07:00 [DBG] Connection 0HMTEO532LGLC established using the following protocol: "Tls12"
+2023-09-06 17:08:54.004 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/swagger/index.html - -
+2023-09-06 17:08:54.038 +07:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2023-09-06 17:08:54.065 +07:00 [DBG] No candidates found for the request path '/swagger/index.html'
+2023-09-06 17:08:54.066 +07:00 [DBG] Request did not match any endpoints
+2023-09-06 17:08:54.162 +07:00 [DBG] Response markup is scheduled to include browser refresh script injection.
+2023-09-06 17:08:54.304 +07:00 [DBG] Response markup was updated to include browser refresh script injection.
+2023-09-06 17:08:54.307 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/_vs/browserLink - -
+2023-09-06 17:08:54.307 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/_framework/aspnetcore-browser-refresh.js - -
+2023-09-06 17:08:54.308 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/swagger/index.html - - - 200 - text/html;charset=utf-8 306.6122ms
+2023-09-06 17:08:54.334 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/_framework/aspnetcore-browser-refresh.js - - - 200 12344 application/javascript;+charset=utf-8 27.0049ms
+2023-09-06 17:08:54.366 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 59.2863ms
+2023-09-06 17:08:54.427 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/swagger/v1/swagger.json - -
+2023-09-06 17:08:54.428 +07:00 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2023-09-06 17:08:54.428 +07:00 [DBG] Request did not match any endpoints
+2023-09-06 17:08:54.558 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 130.4240ms
+2023-09-06 17:09:03.241 +07:00 [DBG] Authentication of the HTTPS connection timed out.
+2023-09-06 17:09:03.241 +07:00 [DBG] Authentication of the HTTPS connection timed out.
+2023-09-06 17:09:03.244 +07:00 [DBG] Connection id "0HMTEO532LGLB" stopped.
+2023-09-06 17:09:03.244 +07:00 [DBG] Connection id "0HMTEO532LGLA" stopped.
+2023-09-06 17:09:03.246 +07:00 [DBG] Connection id "0HMTEO532LGLB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2023-09-06 17:09:03.246 +07:00 [DBG] Connection id "0HMTEO532LGLA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2023-09-06 17:09:08.993 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/api/documentGallery/2 - -
+2023-09-06 17:09:08.998 +07:00 [DBG] 1 candidate(s) found for the request path '/api/documentGallery/2'
+2023-09-06 17:09:09.003 +07:00 [DBG] Endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)' with route pattern 'api/documentGallery/{id:int}' is valid for the request path '/api/documentGallery/2'
+2023-09-06 17:09:09.004 +07:00 [DBG] Request matched endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:09.007 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:09.007 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:09.010 +07:00 [INF] Executing endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:09.031 +07:00 [INF] Route matched with {action = "getById", controller = "DocumentGallery"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] getById(Int32) on controller webapi.Controllers.DocumentGalleryController (webapi).
+2023-09-06 17:09:09.032 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2023-09-06 17:09:09.032 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2023-09-06 17:09:09.032 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2023-09-06 17:09:09.032 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2023-09-06 17:09:09.032 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2023-09-06 17:09:09.033 +07:00 [DBG] Executing controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:09.323 +07:00 [DBG] Executed controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:09.348 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:09.349 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2023-09-06 17:09:09.350 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:09.350 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:09.350 +07:00 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:09.352 +07:00 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:10.707 +07:00 [INF] Getting DocumentGallery by Id
+2023-09-06 17:09:10.713 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2023-09-06 17:09:10.716 +07:00 [DBG] No information found on request to perform content negotiation.
+2023-09-06 17:09:10.716 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2023-09-06 17:09:10.716 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2023-09-06 17:09:10.718 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2023-09-06 17:09:10.718 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Threading.Tasks.Task`1[[webapi.Dto.DocumentGalleryDto, webapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-09-06 17:09:10.743 +07:00 [INF] Executed action webapi.Controllers.DocumentGalleryController.getById (webapi) in 1707.5399ms
+2023-09-06 17:09:10.743 +07:00 [INF] Executed endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:10.750 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/api/documentGallery/2 - - - 200 - application/json;+charset=utf-8 1757.1613ms
+2023-09-06 17:09:14.383 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/api/documentGallery/13334 - -
+2023-09-06 17:09:14.385 +07:00 [DBG] 1 candidate(s) found for the request path '/api/documentGallery/13334'
+2023-09-06 17:09:14.385 +07:00 [DBG] Endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)' with route pattern 'api/documentGallery/{id:int}' is valid for the request path '/api/documentGallery/13334'
+2023-09-06 17:09:14.385 +07:00 [DBG] Request matched endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:14.385 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:14.385 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:14.386 +07:00 [INF] Executing endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:14.386 +07:00 [INF] Route matched with {action = "getById", controller = "DocumentGallery"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] getById(Int32) on controller webapi.Controllers.DocumentGalleryController (webapi).
+2023-09-06 17:09:14.386 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2023-09-06 17:09:14.386 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2023-09-06 17:09:14.386 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2023-09-06 17:09:14.386 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2023-09-06 17:09:14.386 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2023-09-06 17:09:14.386 +07:00 [DBG] Executing controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:14.387 +07:00 [DBG] Executed controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:14.388 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:14.388 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2023-09-06 17:09:14.388 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:14.388 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:14.388 +07:00 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:14.388 +07:00 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:35.100 +07:00 [ERR] System.FormatException: The input string 'asd' was not in a correct format.
+   at System.Number.ThrowOverflowOrFormatException(ParsingStatus status, ReadOnlySpan`1 value, TypeCode type)
+   at System.Int32.Parse(String s)
+   at webapi.Controllers.DocumentGalleryController.getById(Int32 id) in C:\Users\lenny.le\Videos\10\AspDotNetCore - Copy\webapi\Controllers\DocumentGalleryController.cs:line 61
+2023-09-06 17:09:37.438 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2023-09-06 17:09:37.438 +07:00 [DBG] No information found on request to perform content negotiation.
+2023-09-06 17:09:37.438 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2023-09-06 17:09:37.438 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2023-09-06 17:09:37.438 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2023-09-06 17:09:37.438 +07:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2023-09-06 17:09:37.439 +07:00 [INF] Executed action webapi.Controllers.DocumentGalleryController.getById (webapi) in 23052.6278ms
+2023-09-06 17:09:37.439 +07:00 [INF] Executed endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:37.439 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/api/documentGallery/13334 - - - 400 - text/plain;+charset=utf-8 23055.7140ms
+2023-09-06 17:09:47.890 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/api/documentGallery/13334 - -
+2023-09-06 17:09:47.890 +07:00 [DBG] 1 candidate(s) found for the request path '/api/documentGallery/13334'
+2023-09-06 17:09:47.890 +07:00 [DBG] Endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)' with route pattern 'api/documentGallery/{id:int}' is valid for the request path '/api/documentGallery/13334'
+2023-09-06 17:09:47.890 +07:00 [DBG] Request matched endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:47.891 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:47.891 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:09:47.891 +07:00 [INF] Executing endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:47.895 +07:00 [INF] Route matched with {action = "getById", controller = "DocumentGallery"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] getById(Int32) on controller webapi.Controllers.DocumentGalleryController (webapi).
+2023-09-06 17:09:47.895 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2023-09-06 17:09:47.895 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2023-09-06 17:09:47.895 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2023-09-06 17:09:47.895 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2023-09-06 17:09:47.895 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2023-09-06 17:09:47.895 +07:00 [DBG] Executing controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:47.899 +07:00 [DBG] Executed controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
+2023-09-06 17:09:47.899 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:47.900 +07:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2023-09-06 17:09:47.900 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:47.900 +07:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:47.900 +07:00 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2023-09-06 17:09:47.900 +07:00 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2023-09-06 17:09:51.512 +07:00 [ERR] System.FormatException: The input string 'asd' was not in a correct format.
+   at System.Number.ThrowOverflowOrFormatException(ParsingStatus status, ReadOnlySpan`1 value, TypeCode type)
+   at System.Int32.Parse(String s)
+   at webapi.Controllers.DocumentGalleryController.getById(Int32 id) in C:\Users\lenny.le\Videos\10\AspDotNetCore - Copy\webapi\Controllers\DocumentGalleryController.cs:line 61
+2023-09-06 17:09:52.968 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2023-09-06 17:09:52.968 +07:00 [DBG] No information found on request to perform content negotiation.
+2023-09-06 17:09:52.968 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2023-09-06 17:09:52.968 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2023-09-06 17:09:52.968 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2023-09-06 17:09:52.968 +07:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2023-09-06 17:09:52.969 +07:00 [INF] Executed action webapi.Controllers.DocumentGalleryController.getById (webapi) in 5073.3902ms
+2023-09-06 17:09:52.969 +07:00 [INF] Executed endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:09:52.969 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7032/api/documentGallery/13334 - - - 400 - text/plain;+charset=utf-8 5078.9800ms
+2023-09-06 17:10:00.530 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7032/api/documentGallery/13334 - -
+2023-09-06 17:10:00.531 +07:00 [DBG] 1 candidate(s) found for the request path '/api/documentGallery/13334'
+2023-09-06 17:10:00.531 +07:00 [DBG] Endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)' with route pattern 'api/documentGallery/{id:int}' is valid for the request path '/api/documentGallery/13334'
+2023-09-06 17:10:00.531 +07:00 [DBG] Request matched endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:10:00.531 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:10:00.531 +07:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2023-09-06 17:10:00.532 +07:00 [INF] Executing endpoint 'webapi.Controllers.DocumentGalleryController.getById (webapi)'
+2023-09-06 17:10:00.532 +07:00 [INF] Route matched with {action = "getById", controller = "DocumentGallery"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] getById(Int32) on controller webapi.Controllers.DocumentGalleryController (webapi).
+2023-09-06 17:10:00.532 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2023-09-06 17:10:00.532 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2023-09-06 17:10:00.532 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2023-09-06 17:10:00.532 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2023-09-06 17:10:00.532 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2023-09-06 17:10:00.532 +07:00 [DBG] Executing controller factory for controller webapi.Controllers.DocumentGalleryController (webapi)
